@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+}
+
+@layer utilities {
+  .hero-bg { background: linear-gradient(160deg, #eef2ff 0%, #fdf8f0 45%, #fff8ec 100%); }
+  .navy-gradient { background: linear-gradient(135deg, #0f1f4b 0%, #162759 50%, #1a3070 100%); }
+  .gold-gradient { background: linear-gradient(135deg, #f5a623 0%, #e8930e 100%); }
+  .section-alt { background: linear-gradient(180deg, #f4f7ff 0%, #ffffff 100%); }
+  .nfc-bg { background: linear-gradient(160deg, #eef2ff 0%, #fff8ec 100%); }
+
+  .gold-text {
+    background: linear-gradient(90deg, #f5a623, #fbbf24, #f5a623);
+    -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+  }
+  .blue-gold-text {
+    background: linear-gradient(90deg, #1a56db 0%, #f5a623 60%, #e8930e 100%);
+    -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+  }
+
+  .btn-gold {
+    background: linear-gradient(135deg, #f5a623 0%, #e8930e 100%);
+    box-shadow: 0 6px 24px -6px rgba(245,166,35,0.55);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .btn-gold:hover { transform: translateY(-2px); box-shadow: 0 10px 32px -6px rgba(245,166,35,0.7); }
+
+  .card-hover { transition: transform 0.22s ease, box-shadow 0.22s ease; }
+  .card-hover:hover { transform: translateY(-6px); box-shadow: 0 20px 50px -12px rgba(15,31,75,0.18); }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
+  }
+}
